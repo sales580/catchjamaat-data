@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-28T20:57:10Z",
+ "generated": "2026-11-28T20:58:29Z",
  "mosques": {
   "toronto-islamic-centre-community-services": {
    "status": "auto",
@@ -978,7 +978,7 @@
    "rules": {
     "fajr": {
      "t": "fixed",
-     "v": "06:15"
+     "v": "06:30"
     },
     "dhuhr": {
      "t": "fixed",
@@ -1017,7 +1017,7 @@
     "12:30",
     "13:40"
    ],
-   "note": "Read by eye on 20 Nov 2026 from https://abuhuraira.org/ | re-read OK on 2026-11-28",
+   "note": "Read by eye on 20 Nov 2026 from https://abuhuraira.org/ | re-read OK on 2026-11-28 | Fajr 06:30 given by the owner on 2026-11-28",
    "updatedAt": "15:06"
   },
   "north-york-islamic-community-center-nyicc": {
@@ -6675,12 +6675,16 @@
     "isha": {
      "t": "fixed",
      "v": "18:20"
+    },
+    "fajr": {
+     "t": "fixed",
+     "v": "05:50"
     }
    },
    "jummah": [
     "12:30"
    ],
-   "note": "From the owner's screenshot of their a-than.info board (22 Nov); Friday: adhan 12:30, iqamah 1:00 pm; Fajr is not stored because the board shows an iqamah (5:30) earlier than the adhan (5:40) | checked by eye on 2026-11-25: their a-than.info board dated Wed 25 Nov 2026 (adhan / iqamah): Dhuhr 12:10/12:30, Asr 2:28/3:20, Maghrib 4:53/4:55, Isha 6:15/6:20; Friday 12:30, iqamah 1:00 (changed: isha 18:20 (was 18:45)) | re-read OK on 2026-11-28",
+   "note": "From the owner's screenshot of their a-than.info board (22 Nov); Friday: adhan 12:30, iqamah 1:00 pm; Fajr is not stored because the board shows an iqamah (5:30) earlier than the adhan (5:40) | checked by eye on 2026-11-25: their a-than.info board dated Wed 25 Nov 2026 (adhan / iqamah): Dhuhr 12:10/12:30, Asr 2:28/3:20, Maghrib 4:53/4:55, Isha 6:15/6:20; Friday 12:30, iqamah 1:00 (changed: isha 18:20 (was 18:45)) | re-read OK on 2026-11-28 | Fajr 05:50 given by the owner on 2026-11-28",
    "updatedAt": "15:08"
   },
   "milliken-muslim-community": {
