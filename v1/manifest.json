@@ -1,20 +1,20 @@
 {
   "schema": 1,
-  "generated": "2026-12-01T20:47:18Z",
+  "generated": "2026-12-01T20:53:19Z",
   "files": {
     "mosques": {
       "path": "mosques.json",
-      "bytes": 325644,
-      "sha256": "790fbf1d1c3e1d348a0a43eafbf6b9d5309ec0fca21e51a4c15949ad605e8206"
+      "bytes": 325910,
+      "sha256": "b51999e1d2ad8a746a8178b894bcea10e2d85ad8f5e27c7495849973dcf078d4"
     },
     "iqama": {
       "path": "iqama.json",
-      "bytes": 315752,
-      "sha256": "d584125d46400e4e3b52c367489f14f5efeb5123aa76a4b114c8317e9336f846"
+      "bytes": 315915,
+      "sha256": "f3a76fc54849b8b256e7cb299d68203648786d5d36541a2b3cc24f90f7b9c119"
     }
   },
   "counts": {
-    "mosques": 1018,
-    "iqamaRecords": 1018
+    "mosques": 1019,
+    "iqamaRecords": 1019
   }
 }
