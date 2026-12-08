@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated": "2026-12-08T17:04:10Z",
+  "generated": "2026-12-08T17:07:16Z",
   "files": {
     "mosques": {
       "path": "mosques.json",
@@ -9,8 +9,8 @@
     },
     "iqama": {
       "path": "iqama.json",
-      "bytes": 303541,
-      "sha256": "6b474bbea7deee1f58d582f4c1f7d97791bcc5c94066aca33bce6174cc5fc146"
+      "bytes": 303891,
+      "sha256": "223ebb24efbcdad4e2b195f1b0612791a67c95b7ff498e2ab05501272c588966"
     }
   },
   "counts": {
